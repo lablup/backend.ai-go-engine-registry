@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-11-30T20:33:33Z",
+  "lastUpdated": "2026-12-04T17:50:53Z",
   "baseUrl": "https://github.com/lablup/backend.ai-go-engine-registry/releases/download",
   "engines": [
     {
@@ -627,8 +627,8 @@
       ],
       "kind": "speech",
       "latest": {
-        "version": "26.11.26",
-        "releaseDate": "2026-11-26",
+        "version": "26.12.4",
+        "releaseDate": "2026-12-04",
         "minAppVersion": "2.0.4",
         "packages": [
           {
@@ -637,9 +637,9 @@
             "accelerator": "metal",
             "acceleratorVersion": null,
             "variant": null,
-            "filename": "speech-cpp-26.11.26-darwin-arm64-metal.baiengine",
-            "size": 3500059,
-            "sha256": "5775072624cb0f52512acd4c5eaee1ec07461a413103b30f9a1a9f6dc49927ec"
+            "filename": "speech-cpp-26.12.4-darwin-arm64-metal.baiengine",
+            "size": 3533585,
+            "sha256": "275eef105c74112af09046dc11ad9af2b8ea6a71d6f8c4ebd2d380b216f04602"
           },
           {
             "os": "linux",
@@ -647,9 +647,9 @@
             "accelerator": "cpu",
             "acceleratorVersion": null,
             "variant": null,
-            "filename": "speech-cpp-26.11.26-linux-x64-cpu.baiengine",
-            "size": 3784188,
-            "sha256": "4dab35531d1f79dfbe5aab278c74ff48ec7399cdae1e9b32c3cb3233b320c10c"
+            "filename": "speech-cpp-26.12.4-linux-x64-cpu.baiengine",
+            "size": 3832026,
+            "sha256": "375392475003ff1ffc49f5c9ad7c84c3ff6099d7db42e504a598f41a32ca726e"
           },
           {
             "os": "linux",
@@ -657,9 +657,9 @@
             "accelerator": "vulkan",
             "acceleratorVersion": null,
             "variant": null,
-            "filename": "speech-cpp-26.11.26-linux-x64-vulkan.baiengine",
-            "size": 16663666,
-            "sha256": "e660ed4779ba4a6e1dd00c6afc0a19c8d9e7bd77d2b14a8de517229b6cfb7c71"
+            "filename": "speech-cpp-26.12.4-linux-x64-vulkan.baiengine",
+            "size": 16716215,
+            "sha256": "aedee3755281761dd4ce79b4b250aac46d30af1aa23a9bbccb6607858b2cbfa0"
           },
           {
             "os": "win32",
@@ -667,12 +667,12 @@
             "accelerator": "vulkan",
             "acceleratorVersion": null,
             "variant": null,
-            "filename": "speech-cpp-26.11.26-win32-x64-vulkan.baiengine",
-            "size": 15247922,
-            "sha256": "119ca6143092529bf52cd0a157c95f4986821685bd138e333e81041566f49507"
+            "filename": "speech-cpp-26.12.4-win32-x64-vulkan.baiengine",
+            "size": 15281644,
+            "sha256": "49e5eb8202100776cfa244b4bae971a3f19d0ca0ee3bfc77484cd6f6a9d97508"
           }
         ],
-        "upstream": "v0.11.2",
+        "upstream": "v0.12.0",
         "architectures": [
           "qwen3-tts",
           "irodori-tts",
