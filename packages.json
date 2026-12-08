@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-07T20:52:28Z",
+  "lastUpdated": "2026-12-08T05:55:10Z",
   "baseUrl": "https://github.com/lablup/backend.ai-go-engine-registry/releases/download",
   "engines": [
     {
@@ -591,15 +591,15 @@
         "win32"
       ],
       "latest": {
-        "version": "26.6.8",
-        "releaseDate": "2026-12-06",
+        "version": "12.4.0",
+        "releaseDate": "2026-08-13",
         "packages": [
           {
             "os": "win32",
             "arch": "x64",
             "filename": "cuda12-runtime-12.4.0-win32-x64.bairuntime",
-            "size": 401140617,
-            "sha256": "34234e55cf04a2b78e0b64c743b1bbca8a416865f010daaab45a997cf1156c20"
+            "size": 401336774,
+            "sha256": "c056652b7d56eeab588857a2f3a07189fdee5e6721a0e608a76dd32f59264322"
           }
         ]
       }
