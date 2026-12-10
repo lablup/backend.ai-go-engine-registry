@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-08T05:55:10Z",
+  "lastUpdated": "2026-12-10T06:28:08Z",
   "baseUrl": "https://github.com/lablup/backend.ai-go-engine-registry/releases/download",
   "engines": [
     {
@@ -526,36 +526,42 @@
         "linux"
       ],
       "latest": {
-        "version": "26.11.30",
-        "releaseDate": "2026-12-01",
+        "version": "26.12.8",
+        "releaseDate": "2026-12-10",
         "minAppVersion": "2.0.0",
         "packages": [
           {
             "os": "darwin",
             "arch": "arm64",
-            "filename": "mlxcel-26.11.30-darwin-arm64-metal.baiengine",
-            "size": 66360720,
-            "sha256": "fa1b96ff9b220fbde11b3130f149695e7e292a237ebd7801b1067f1e06e07461",
-            "accelerator": "metal"
+            "accelerator": "metal",
+            "acceleratorVersion": null,
+            "variant": null,
+            "filename": "mlxcel-26.12.8-darwin-arm64-metal.baiengine",
+            "size": 67918038,
+            "sha256": "11e6acbab09e74a22d8a1878e052f8e5bc5f418a5dfe8d5b9336e638755a0eec"
           },
           {
             "os": "linux",
             "arch": "arm64",
-            "filename": "mlxcel-26.11.30-linux-arm64-cuda13.baiengine",
-            "size": 107166247,
-            "sha256": "85c6eea59b920aad42d45fc7883cad3e13626d0575f3df5116f41dd2f77fe656",
-            "accelerator": "cuda13"
+            "accelerator": "cuda13",
+            "acceleratorVersion": null,
+            "variant": null,
+            "filename": "mlxcel-26.12.8-linux-arm64-cuda13.baiengine",
+            "size": 108777513,
+            "sha256": "71cd54dc806515a0c33debe13cb7783a3ce26d0a56639f50c8e30113f2d1c218"
           },
           {
             "os": "linux",
             "arch": "x64",
-            "filename": "mlxcel-26.11.30-linux-x64-cuda13.baiengine",
-            "size": 180130899,
-            "sha256": "29d96ff5aa26e6217f339cf218afdcffaa0a859d37540cea848c26b432cb889c",
-            "accelerator": "cuda13"
+            "accelerator": "cuda13",
+            "acceleratorVersion": null,
+            "variant": null,
+            "filename": "mlxcel-26.12.8-linux-x64-cuda13.baiengine",
+            "size": 182003382,
+            "sha256": "df61ede9d18a3a9f1eb45e8c3771e5c8e63002f27d659c62043512cd8af0a6a7"
           }
         ],
-        "upstream": "v0.9.0"
+        "upstream": "v0.10.0-beta.1"
       }
     }
   ],
