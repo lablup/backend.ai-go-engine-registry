@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-10T06:28:08Z",
+  "lastUpdated": "2026-12-13T00:31:56Z",
   "baseUrl": "https://github.com/lablup/backend.ai-go-engine-registry/releases/download",
   "engines": [
     {
@@ -23,182 +23,151 @@
           {
             "os": "darwin",
             "arch": "arm64",
-            "accelerator": "metal",
-            "acceleratorVersion": null,
-            "variant": null,
             "filename": "llama-cpp-26.12.7-darwin-arm64-metal.baiengine",
             "size": 9804285,
-            "sha256": "f9d70c5d255713d359fa2aa7b529c71e7c135e5a2a925ce4fe674b41c4b67c7b"
+            "sha256": "f9d70c5d255713d359fa2aa7b529c71e7c135e5a2a925ce4fe674b41c4b67c7b",
+            "accelerator": "metal"
           },
           {
             "os": "linux",
             "arch": "arm64",
-            "accelerator": "cpu",
-            "acceleratorVersion": null,
-            "variant": null,
             "filename": "llama-cpp-26.12.7-linux-arm64-cpu.baiengine",
             "size": 14522292,
-            "sha256": "a4225cfe6b015adbaefa20467c6e35399937acebf9a71894b807ff3a24f99580"
+            "sha256": "a4225cfe6b015adbaefa20467c6e35399937acebf9a71894b807ff3a24f99580",
+            "accelerator": "cpu"
           },
           {
             "os": "linux",
             "arch": "arm64",
-            "accelerator": "cuda13",
-            "acceleratorVersion": null,
-            "variant": "gb10",
             "filename": "llama-cpp-26.12.7-linux-arm64-cuda13-gb10.baiengine",
             "size": 40280568,
-            "sha256": "6b66be3d0e0c1df13af6e91aeda125f8238112cf33fa7c255fa6763c0b6f1b40"
+            "sha256": "6b66be3d0e0c1df13af6e91aeda125f8238112cf33fa7c255fa6763c0b6f1b40",
+            "accelerator": "cuda13"
           },
           {
             "os": "linux",
             "arch": "arm64",
-            "accelerator": "cuda13",
-            "acceleratorVersion": null,
-            "variant": "gh200",
             "filename": "llama-cpp-26.12.7-linux-arm64-cuda13-gh200.baiengine",
             "size": 64930709,
-            "sha256": "4b456aab9b86fae138ba5f876d2aaa2141123c9e84df3f8af052e9fa7ac1a671"
+            "sha256": "4b456aab9b86fae138ba5f876d2aaa2141123c9e84df3f8af052e9fa7ac1a671",
+            "accelerator": "cuda13"
           },
           {
             "os": "linux",
             "arch": "arm64",
-            "accelerator": "vulkan",
-            "acceleratorVersion": null,
-            "variant": null,
             "filename": "llama-cpp-26.12.7-linux-arm64-vulkan.baiengine",
             "size": 24351683,
-            "sha256": "7d0429e292e995844d2de7b362289070f9feec7b054c56d1d9a90cf5cba40a1a"
+            "sha256": "7d0429e292e995844d2de7b362289070f9feec7b054c56d1d9a90cf5cba40a1a",
+            "accelerator": "vulkan"
           },
           {
             "os": "linux",
             "arch": "x64",
-            "accelerator": "cpu",
-            "acceleratorVersion": null,
-            "variant": null,
             "filename": "llama-cpp-26.12.7-linux-x64-cpu.baiengine",
             "size": 18628349,
-            "sha256": "29e2ae2446fa862423d460dd43a5fd6bfe58c242b45f32715628516cac0ff819"
+            "sha256": "29e2ae2446fa862423d460dd43a5fd6bfe58c242b45f32715628516cac0ff819",
+            "accelerator": "cpu"
           },
           {
             "os": "linux",
             "arch": "x64",
-            "accelerator": "cuda12",
-            "acceleratorVersion": null,
-            "variant": null,
             "filename": "llama-cpp-26.12.7-linux-x64-cuda12.baiengine",
             "size": 330810285,
-            "sha256": "d717f96f2956d7579109bf01b6673a662c5bc74712fd5825c2b43639bb7bb271"
+            "sha256": "d717f96f2956d7579109bf01b6673a662c5bc74712fd5825c2b43639bb7bb271",
+            "accelerator": "cuda12"
           },
           {
             "os": "linux",
             "arch": "x64",
-            "accelerator": "cuda13",
-            "acceleratorVersion": null,
-            "variant": null,
             "filename": "llama-cpp-26.12.7-linux-x64-cuda13.baiengine",
             "size": 265703538,
-            "sha256": "40f2bde66d536785fb0978c47f5bc1deadd78fae062b405eb8c529c42472a3e7"
+            "sha256": "40f2bde66d536785fb0978c47f5bc1deadd78fae062b405eb8c529c42472a3e7",
+            "accelerator": "cuda13"
           },
           {
             "os": "linux",
             "arch": "x64",
-            "accelerator": "hip",
-            "acceleratorVersion": "10.0.0",
-            "variant": null,
             "filename": "llama-cpp-26.12.7-linux-x64-hip.baiengine",
             "size": 300902616,
-            "sha256": "10329b797bd0c0af4fdd857ffc5c921f71b42466035665f8dd02793829e3c614"
+            "sha256": "10329b797bd0c0af4fdd857ffc5c921f71b42466035665f8dd02793829e3c614",
+            "accelerator": "hip",
+            "acceleratorVersion": "10.0.0"
           },
           {
             "os": "linux",
             "arch": "x64",
-            "accelerator": "vulkan",
-            "acceleratorVersion": null,
-            "variant": null,
             "filename": "llama-cpp-26.12.7-linux-x64-vulkan.baiengine",
             "size": 31156765,
-            "sha256": "0cd942652e0ce124926fd798d88b6f294a1c5cc35ccb6b47102c8f5e8a3117ad"
+            "sha256": "0cd942652e0ce124926fd798d88b6f294a1c5cc35ccb6b47102c8f5e8a3117ad",
+            "accelerator": "vulkan"
           },
           {
             "os": "win32",
             "arch": "arm64",
-            "accelerator": "cpu",
-            "acceleratorVersion": null,
-            "variant": null,
             "filename": "llama-cpp-26.12.7-win32-arm64-cpu.baiengine",
             "size": 14152454,
-            "sha256": "99f7cb48cbac608abfdaeb2dec4307fa9681f4415506a3b374fa212dd3d91749"
+            "sha256": "99f7cb48cbac608abfdaeb2dec4307fa9681f4415506a3b374fa212dd3d91749",
+            "accelerator": "cpu"
           },
           {
             "os": "win32",
             "arch": "arm64",
-            "accelerator": "cuda13",
-            "acceleratorVersion": "13.5.0",
-            "variant": null,
             "filename": "llama-cpp-26.12.7-win32-arm64-cuda13.baiengine",
             "size": 222884702,
-            "sha256": "f9ea067b9c2887a17d31e303975243d93ad0a4951ab76acca01d467c969a8f7a"
+            "sha256": "f9ea067b9c2887a17d31e303975243d93ad0a4951ab76acca01d467c969a8f7a",
+            "accelerator": "cuda13",
+            "acceleratorVersion": "13.5.0"
           },
           {
             "os": "win32",
             "arch": "x64",
-            "accelerator": "cpu",
-            "acceleratorVersion": null,
-            "variant": null,
             "filename": "llama-cpp-26.12.7-win32-x64-cpu.baiengine",
             "size": 22399009,
-            "sha256": "bac79fe2d56336c37e06e078f6cca48e47ff631cb5e67a7c08452e437b2b1f2d"
+            "sha256": "bac79fe2d56336c37e06e078f6cca48e47ff631cb5e67a7c08452e437b2b1f2d",
+            "accelerator": "cpu"
           },
           {
             "os": "win32",
             "arch": "x64",
-            "accelerator": "cuda12",
-            "acceleratorVersion": "12.4.0",
-            "variant": null,
             "filename": "llama-cpp-26.12.7-win32-x64-cuda12.baiengine",
             "size": 386304291,
-            "sha256": "69d16a6d9e41b64fdaf412b2054d04183be8bceed0840613e9c0aa22fda81d0e"
+            "sha256": "69d16a6d9e41b64fdaf412b2054d04183be8bceed0840613e9c0aa22fda81d0e",
+            "accelerator": "cuda12",
+            "acceleratorVersion": "12.4.0"
           },
           {
             "os": "win32",
             "arch": "x64",
-            "accelerator": "cuda13",
-            "acceleratorVersion": "13.5.0",
-            "variant": null,
             "filename": "llama-cpp-26.12.7-win32-x64-cuda13.baiengine",
             "size": 231481332,
-            "sha256": "baf2cd26181b88b23101868d378060be240c3bf6fb733b1458cbee365eef08b7"
+            "sha256": "baf2cd26181b88b23101868d378060be240c3bf6fb733b1458cbee365eef08b7",
+            "accelerator": "cuda13",
+            "acceleratorVersion": "13.5.0"
           },
           {
             "os": "win32",
             "arch": "x64",
-            "accelerator": "hip",
-            "acceleratorVersion": "10.0.0",
-            "variant": null,
             "filename": "llama-cpp-26.12.7-win32-x64-hip.baiengine",
             "size": 281790292,
-            "sha256": "b8079e31550be7b782be1b63cf4ff455b75d65f152982e94f6bb8cb71da369bf"
+            "sha256": "b8079e31550be7b782be1b63cf4ff455b75d65f152982e94f6bb8cb71da369bf",
+            "accelerator": "hip",
+            "acceleratorVersion": "10.0.0"
           },
           {
             "os": "win32",
             "arch": "x64",
-            "accelerator": "sycl",
-            "acceleratorVersion": null,
-            "variant": null,
             "filename": "llama-cpp-26.12.7-win32-x64-sycl.baiengine",
             "size": 178522402,
-            "sha256": "92e56aede9d841a9115c2ed3e2faa9efc4a1683dd25c69634366b36eedf23079"
+            "sha256": "92e56aede9d841a9115c2ed3e2faa9efc4a1683dd25c69634366b36eedf23079",
+            "accelerator": "sycl"
           },
           {
             "os": "win32",
             "arch": "x64",
-            "accelerator": "vulkan",
-            "acceleratorVersion": null,
-            "variant": null,
             "filename": "llama-cpp-26.12.7-win32-x64-vulkan.baiengine",
             "size": 35331538,
-            "sha256": "a436e38203878f16bbe1cbc2517318fd7bc4dbd2bbb0b5ea14c3c95c1f4c3edb"
+            "sha256": "a436e38203878f16bbe1cbc2517318fd7bc4dbd2bbb0b5ea14c3c95c1f4c3edb",
+            "accelerator": "vulkan"
           }
         ],
         "upstream": "b13046",
@@ -533,32 +502,26 @@
           {
             "os": "darwin",
             "arch": "arm64",
-            "accelerator": "metal",
-            "acceleratorVersion": null,
-            "variant": null,
             "filename": "mlxcel-26.12.8-darwin-arm64-metal.baiengine",
             "size": 67918038,
-            "sha256": "11e6acbab09e74a22d8a1878e052f8e5bc5f418a5dfe8d5b9336e638755a0eec"
+            "sha256": "11e6acbab09e74a22d8a1878e052f8e5bc5f418a5dfe8d5b9336e638755a0eec",
+            "accelerator": "metal"
           },
           {
             "os": "linux",
             "arch": "arm64",
-            "accelerator": "cuda13",
-            "acceleratorVersion": null,
-            "variant": null,
             "filename": "mlxcel-26.12.8-linux-arm64-cuda13.baiengine",
             "size": 108777513,
-            "sha256": "71cd54dc806515a0c33debe13cb7783a3ce26d0a56639f50c8e30113f2d1c218"
+            "sha256": "71cd54dc806515a0c33debe13cb7783a3ce26d0a56639f50c8e30113f2d1c218",
+            "accelerator": "cuda13"
           },
           {
             "os": "linux",
             "arch": "x64",
-            "accelerator": "cuda13",
-            "acceleratorVersion": null,
-            "variant": null,
             "filename": "mlxcel-26.12.8-linux-x64-cuda13.baiengine",
             "size": 182003382,
-            "sha256": "df61ede9d18a3a9f1eb45e8c3771e5c8e63002f27d659c62043512cd8af0a6a7"
+            "sha256": "df61ede9d18a3a9f1eb45e8c3771e5c8e63002f27d659c62043512cd8af0a6a7",
+            "accelerator": "cuda13"
           }
         ],
         "upstream": "v0.10.0-beta.1"
@@ -576,7 +539,7 @@
       ],
       "latest": {
         "version": "7.14.0",
-        "releaseDate": "2026-12-06",
+        "releaseDate": "2026-08-13",
         "packages": [
           {
             "os": "win32",
@@ -616,12 +579,12 @@
       "description": "NVIDIA CUDA 13 runtime libraries (cuBLAS, cuBLASLt, cuDNN)",
       "category": "cuda",
       "platforms": [
-        "linux",
-        "win32"
+        "win32",
+        "linux"
       ],
       "latest": {
         "version": "13.5.0",
-        "releaseDate": "2026-12-06",
+        "releaseDate": "2026-11-25",
         "packages": [
           {
             "os": "linux",
