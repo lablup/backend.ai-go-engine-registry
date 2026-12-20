@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-13T19:47:05Z",
+  "lastUpdated": "2026-12-20T00:24:49Z",
   "baseUrl": "https://github.com/lablup/backend.ai-go-engine-registry/releases/download",
   "engines": [
     {
@@ -39,17 +39,17 @@
           {
             "os": "linux",
             "arch": "arm64",
-            "filename": "llama-cpp-26.12.7-linux-arm64-cuda13-gb10.baiengine",
-            "size": 40280568,
-            "sha256": "6b66be3d0e0c1df13af6e91aeda125f8238112cf33fa7c255fa6763c0b6f1b40",
+            "filename": "llama-cpp-26.12.7-linux-arm64-cuda13-gh200.baiengine",
+            "size": 64930709,
+            "sha256": "4b456aab9b86fae138ba5f876d2aaa2141123c9e84df3f8af052e9fa7ac1a671",
             "accelerator": "cuda13"
           },
           {
             "os": "linux",
             "arch": "arm64",
-            "filename": "llama-cpp-26.12.7-linux-arm64-cuda13-gh200.baiengine",
-            "size": 64930709,
-            "sha256": "4b456aab9b86fae138ba5f876d2aaa2141123c9e84df3f8af052e9fa7ac1a671",
+            "filename": "llama-cpp-26.12.7-linux-arm64-cuda13-gb10.baiengine",
+            "size": 40280568,
+            "sha256": "6b66be3d0e0c1df13af6e91aeda125f8238112cf33fa7c255fa6763c0b6f1b40",
             "accelerator": "cuda13"
           },
           {
@@ -496,38 +496,32 @@
       ],
       "latest": {
         "version": "26.12.13",
-        "releaseDate": "2026-12-13",
+        "releaseDate": "2026-12-14",
         "minAppVersion": "2.0.0",
         "packages": [
           {
             "os": "darwin",
             "arch": "arm64",
-            "accelerator": "metal",
-            "acceleratorVersion": null,
-            "variant": null,
             "filename": "mlxcel-26.12.13-darwin-arm64-metal.baiengine",
             "size": 68469306,
-            "sha256": "35f5c8129f14dc24787952adb8f7ceba2089e7cb4229d9277bed1e0dde4d9c64"
+            "sha256": "35f5c8129f14dc24787952adb8f7ceba2089e7cb4229d9277bed1e0dde4d9c64",
+            "accelerator": "metal"
           },
           {
             "os": "linux",
             "arch": "arm64",
-            "accelerator": "cuda13",
-            "acceleratorVersion": null,
-            "variant": null,
             "filename": "mlxcel-26.12.13-linux-arm64-cuda13.baiengine",
             "size": 110381401,
-            "sha256": "b94b32cccd54667e1b3b7c3348fef4083cee928665ef78c76b5b18199fd71af3"
+            "sha256": "b94b32cccd54667e1b3b7c3348fef4083cee928665ef78c76b5b18199fd71af3",
+            "accelerator": "cuda13"
           },
           {
             "os": "linux",
             "arch": "x64",
-            "accelerator": "cuda13",
-            "acceleratorVersion": null,
-            "variant": null,
             "filename": "mlxcel-26.12.13-linux-x64-cuda13.baiengine",
             "size": 184831535,
-            "sha256": "6587d20cc454c79b633a13635a2143b3d40e27bb0893da972bb43d2f747ce55b"
+            "sha256": "6587d20cc454c79b633a13635a2143b3d40e27bb0893da972bb43d2f747ce55b",
+            "accelerator": "cuda13"
           }
         ],
         "upstream": "v0.10.0-beta.2"
