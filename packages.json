@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-26T04:37:08Z",
+  "lastUpdated": "2026-12-27T00:25:59Z",
   "baseUrl": "https://github.com/lablup/backend.ai-go-engine-registry/releases/download",
   "engines": [
     {
@@ -502,32 +502,26 @@
           {
             "os": "darwin",
             "arch": "arm64",
-            "accelerator": "metal",
-            "acceleratorVersion": null,
-            "variant": null,
             "filename": "mlxcel-26.12.25-darwin-arm64-metal.baiengine",
             "size": 70410152,
-            "sha256": "0fdbc5b531dcaa14d69370b135466ebf8d514b0207fd553c6fd12e2717f34a89"
+            "sha256": "0fdbc5b531dcaa14d69370b135466ebf8d514b0207fd553c6fd12e2717f34a89",
+            "accelerator": "metal"
           },
           {
             "os": "linux",
             "arch": "arm64",
-            "accelerator": "cuda13",
-            "acceleratorVersion": null,
-            "variant": null,
             "filename": "mlxcel-26.12.25-linux-arm64-cuda13.baiengine",
             "size": 115717984,
-            "sha256": "be8abc4ab81e076a6051635fcb07f3c297879bfa71b0bf0d63dbb71fd1cf251f"
+            "sha256": "be8abc4ab81e076a6051635fcb07f3c297879bfa71b0bf0d63dbb71fd1cf251f",
+            "accelerator": "cuda13"
           },
           {
             "os": "linux",
             "arch": "x64",
-            "accelerator": "cuda13",
-            "acceleratorVersion": null,
-            "variant": null,
             "filename": "mlxcel-26.12.25-linux-x64-cuda13.baiengine",
             "size": 193960180,
-            "sha256": "a0f9d4a6cedb0ec957d382ebf5bdc8ba2574ecf4209be9c164f93dd925ad8ef4"
+            "sha256": "a0f9d4a6cedb0ec957d382ebf5bdc8ba2574ecf4209be9c164f93dd925ad8ef4",
+            "accelerator": "cuda13"
           }
         ],
         "upstream": "v0.10.0-rc.1"
@@ -585,8 +579,8 @@
       "description": "NVIDIA CUDA 13 runtime libraries (cuBLAS, cuBLASLt, cuDNN)",
       "category": "cuda",
       "platforms": [
-        "win32",
-        "linux"
+        "linux",
+        "win32"
       ],
       "latest": {
         "version": "13.5.0",
